@@ -1,0 +1,1 @@
+Aplikasi Penilaian Akademik dan Penentuan Kelulusan Mahasiswa adalah program berbasis antarmuka teks (CLI) yang dirancang untuk mengolah nilai beberapa mahasiswa pada beberapa mata kuliah, menentukan grade beserta keterangan predikat tiap mata kuliah, menghitung Indeks Prestasi (IP), menentukan grade akhir, serta menetapkan status kelulusan mahasiswa. 
